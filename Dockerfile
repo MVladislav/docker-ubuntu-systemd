@@ -1,4 +1,4 @@
-ARG VERSION_UBUNTU=resolute-20261105.1
+ARG VERSION_UBUNTU=resolute-20261123
 FROM ubuntu:${VERSION_UBUNTU}
 
 # ------------------------------------------------------------------------------
